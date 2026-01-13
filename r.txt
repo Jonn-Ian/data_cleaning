@@ -1,0 +1,38 @@
+# Core numerical & data handling
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Working with databases
+sqlalchemy
+
+# Jupyter & notebooks
+jupyter
+ipykernel
+
+# Statistics & analysis
+scipy
+statsmodels
+
+# Excel & file formats
+openpyxl
+xlrd
+pyarrow
+
+# Utilities
+python-dotenv
+mysql-connector-python
+
+# If you work with PostgreSQL
+psycopg2-binary
+
+scikit-learn
+
+# for data scraping
+requests
+beautifulsoup4
+
